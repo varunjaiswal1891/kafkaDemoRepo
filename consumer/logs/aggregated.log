@@ -1,0 +1,3 @@
+[2026-02-06T15:05:45.295027Z] order-service INFO: Order created
+[2026-02-06T15:05:10.554658Z] user-service INFO: User login successful
+[2026-02-06T15:06:09.510039Z] payment-service WARN: Payment retry attempted
